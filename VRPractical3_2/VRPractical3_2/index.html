@@ -1,12 +1,11 @@
 <html>
   <head>
     <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
-    <script src="script.js"></script>
+
   </head>
     <body >
-      <a-scene >
-        
-        <a-box wireframe="true" width="3" height="3" depth="4">
+      <a-scene > 
+        <a-entity id = "spongebob" position="0 -10 0">
           <a-box side="double"position="1 1.4 -3" rotation="0 45 0" width="3" height="0.1" depth="2.5" color="#FFBB00"></a-box>
           <a-torus-knot side="double"position="1 1.6 -3" rotation="3 50 90" width="0.1" height="0.1" depth="0.5" scale="0.2d" color="#90EE90"></a-torus-knot>
           <a-cylinder side="double" position="1 0.75 -3" radius="1.5" height="0.5" color="#FFC65D"></a-cylinder>
@@ -20,14 +19,17 @@
           <a-ring side="double" position="1.2 2 -1.47" rotation="1 -4 0" radius-inner="0.1" radius-outer="0.25" color="#000000"></a-ring>
           <a-ring side="double" position="0.5 2 -1.47" rotation="1 -4 0" radius-inner="0.1" radius-outer="0.25" color="#000000"></a-ring>
           </a-box>
+        </a-entity>
           <a-plane color="brown" position="0 0 -5" rotation="-90 0 0" width="50" height="50"></a-plane>
           <a-sky color="blue"></a-sky>
 
         <a-camera position="0 2 0">
-          <a-cursor raycaster="objects: [interact]"></a-cursor>
+          <a-cursor></a-cursor>
         </a-camera>
         
       </a-scene>
 
     </body>
+      <script src="script.js"></script>
+    <script src="spongebob.js"></script>
 </html>
